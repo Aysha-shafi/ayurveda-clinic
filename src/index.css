@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kotta+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Modern:wght@100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  
+  --font-marcellus: "Marcellus", serif;
+  --font-kotta-one: "Kotta One", serif;
+  --font-lato: "Lato", sans-serif;
+--font-playwrite: "Playwrite US Modern", cursive;
+--font-manrope: "Manrope", sans-serif;
+--font-poppins: "Poppins", sans-serif;
+--font-inter: "Inter", sans-serif;
+}
+
+
